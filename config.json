@@ -1,0 +1,19 @@
+{
+  "apis": {
+    "ip_api": "https://ip-api.com/json",
+    "phoneinfoga_local": "http://localhost:5000/api/v2",
+    "phoneinfoga_docker": "phoneinfoga:latest"
+  },
+  "timeout": 10,
+  "color_enabled": true,
+  "rate_limit": {
+    "enabled": true,
+    "requests_per_minute": 30
+  },
+  "features": {
+    "phone_lookup": true,
+    "ip_geolocation": true,
+    "domain_lookup": true,
+    "phone_to_ip": true
+  }
+}
